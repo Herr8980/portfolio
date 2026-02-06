@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr"> 
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Haris K.</title>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { display: flex; font-family: 'Segoe UI', Tahoma, sans-serif; background-image:url("Images/image4.jpeg"); background-size: cover; color: white; }
+
+        /* ---- SIDEBAR ---- */
+        #sidebar {
+            width: 250px;
+            background: rgba(0, 31, 63, 0.95);
+            color: #f1f1f1;
+            height: 100vh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            padding: 30px 20px;
+            transition: 0.3s;
+            z-index: 1200;
+        }
+        #sidebar h2 { margin-bottom: 30px; color: #4facfe; }
+        #sidebar ul { list-style: none; }
+        #sidebar ul li { margin: 20px 0; }
+        #sidebar ul li a { text-decoration: none; color: #d6e6f7; font-size: 1.1rem; transition: 0.3s; }
+        #sidebar ul li a:hover { color: #00f2fe; }
+
+        /* ---- TOGGLE BUTTON ---- */
+        #toggleBtn {
+            position: fixed;
+            top: 15px;
+            left: 15px;
+            background: #4facfe;
+            border: none;
+            padding: 10px 15px;
+            font-size: 20px;
+            border-radius: 6px;
+            color: white;
+            cursor: pointer;
+            display: none;
+            z-index: 2000;
+        }
+
+        /* ---- MAIN CONTENT ---- */
+        #content { margin-left: 250px; padding: 40px 30px; width: 100%; transition: 0.3s; }
+
+        nav { display: none; }
+
+        header { text-align: center; padding: 120px 20px 60px; background: linear-gradient(135deg, #4facfe, #00f2fe); color: white; border-radius: 15px; }
+        header h1 { font-size: 2.5rem; margin-bottom: 15px; }
+
+        section { background: rgba(0,0,0,0.6); padding: 40px 20px; margin-top: 40px; border-radius: 12px; }
+        section h1 { text-align: center; margin-bottom: 30px; color: #339afa; }
+        section p{ display: flex;}
+
+        .presentation-image{display: flex;}
+        .presentation-image img { width: 100%; max-width: 200px; margin: auto; display: block; border-radius: 15px; }
+        .presentation-image p{ padding-left: 20px; font-size: medium;}
+
+        .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap: 20px; }
+        .skill { background: white; color: #222; padding: 20px; border-radius: 10px; }
+        .progress { background: #eee; border-radius: 10px; overflow: hidden; }
+        .progress div { height: 10px; background: #4facfe; }
+        
+
+        .projects { display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 25px; }
+        .project { background: white; padding: 20px; color: #222; border-radius: 10px; }
+        .project a {
+            color: #1f95fc;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s ease, transform 0.12s ease;
+        }
+        .project a:hover {
+            color: #00f2fe;
+            text-decoration: underline;
+            transform: translateY(-2px);
+        }
+        .project a:visited { color: #41a3ff; }
+
+    
+        form{max-width:500px; margin:auto;}
+        form input,form textarea{width:100%;padding:10px;margin:10px 0;border:none;border-radius:6px;}
+        form button{background:#4facfe;color:white;border:none;padding:12px;width:100%;border-radius:6px;cursor:pointer;}
+        
+        
+        span{ color: #4facfe; font-weight: bold;}
+        footer { background: #000a12; padding: 40px 20px; margin-top: 40px; border-radius: 12px; display: flex; justify-content: space-around; flex-wrap: wrap; }
+        footer img{ max-width: 20px;}
+        @media (max-width: 900px) {
+            #sidebar { left: -260px; }
+            #sidebar.active { left: 0; }
+            #toggleBtn { display: block; }
+            #content { margin-left: 0; }
+        }
+    </style>
+</head>
+<body>
+<button id="toggleBtn">☰</button>
+
+<div id="sidebar">
+    <h2>MENU</h2>
+    <ul>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</div>
+
+<div id="content">
+    <header>
+        <h1>Bienvenue, je suis Haris K.</h1>
+        <p>Ingénieur en transformation & contrôle qualité / Développeur NTIC</p>
+    </header>
+
+    <section id="about">
+        <h1>À propos de moi</h1>
+        <div class="presentation-image">
+            <img src="images/WhatsApp Image 2025-04-01 at 10.49.34.jpeg" alt="photo profil" />
+            <p>🎓Je suis un ingénieur spécialisé en transformation et contrôle qualité, passionné par les nouvelles technologies et les systèmes intelligents plus paticulièrement la robotique  <br> <br> 🎓Dispose d'une expérience professionnelle autant dans le domaine des sciences alimentaires que dans le domaine des TIC</p>
+            <p> 🎓Titulaire d'un Master en sciences alimentaires et actuellement suivant une formation professionnelle en développement des applications web à l'université Saint Jean <br> <br> 🎓Titulaire d'un baccalauréat série scientifique obtenu au lycée bilingue de Bétaré-Oya</p>
+            <p>🎯 Mon objectif est d'optimiser l'expérience acquise dans le domaine alimentaire à partir de la formation dans le domaine des TIC </p>
+        </div>
+    </section>
+       
+
+    <section id="skills">
+        <h1>Compétences</h1>
+        <div class="skills">
+            <div class="skill"><h3>Contrôle Qualité</h3><div class="progress"><div style="width:80%"></div></div></div>
+            <div class="skill"><h3>HTML</h3><div class="progress"><div style="width:70%"></div></div></div>
+            <div class="skill"><h3>Javascript</h3><div class="progress"><div style="width:60%"></div></div></div>
+            <div class="skill"><h3>Francais</h3><div class="progress"><div style="width:90%"></div></div></div>
+            <div class="skill"><h3>CSS</h3><div class="progress"><div style="width:70%"></div></div></div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h1>Projets Réalisés</h1>
+        <div class="projects">
+            <div class="project"><h4><a href="https://github.com/Herr8980/library_management_app" target="_blank">Bibliothèque virtuelle</a></h4><p>Bibliothèque virtuelle</p><p>Emprunts, suivi des lectures, gestion en ligne.</p><p class="dates">2025</p></div>
+            <div class="project"><h4><a href="css.html">Plateforme de vente de nourriture</a></h4><p>Présentation et réservation de mets locaux.</p><p class="dates">2024 - 2025</p></div>
+            <div class="project"><h4><a href="portfolio.html">Portfolio virtuel</a></h4><p>Intélligent avec une interface innovante et responsive</p><p class="dates">2025</p></div>
+            <div class="project"><h4><a href="https://youtu.be/BSJpF5gBULg">Conservateur alimentaire bio</a></h4><p> prolongement de la durée de conservation des aliments</p><p class="dates">2020 - 2023</p></div>
+            
+            
+        </div>
+    </section>
+    <section id="contact">
+    <h1 data-fr="Contactez-moi" data-en="Contact me">Contactez-moi</h1>
+        <form id="contactForm">
+        <input type="text" name="name" placeholder="Nom / Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" rows="5" placeholder="Message"></textarea>
+        <button type="submit"
+        data-fr="Envoyer le message"
+        data-en="Send message">
+        Envoyer le message
+        </button>
+        <input type="text" name="website" id="website" style="display:none">
+        <p id="status" style="margin-top:10px;"></p>
+        </form>
+
+    </section>
+
+    <footer>
+        <div>
+            <h3>Services</h3>
+            <p>Développement web</p>
+            <p>Stratégie digitale</p>
+            <p>Formation</p>
+        </div>
+        <div>
+            <h3>Entreprise</h3>
+            <p>Ingénieurs experts</p>
+            <p>Communauté active</p>
+            <p>Projets internationaux</p>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p><img src="images/gmail.webp" alt=""> Gmail: <a href="https://accounts.google.com/SignOutOptions?hl=fr&continue=https://mail.google.com/mail/&service=mail&ec=GBRAFw">hariskevin478@gmail.com</a></p>
+            <p><img src="images/linkedin.webp" alt=""> LinkedIn : <a href="https://www.linkedin.com/in/haris-tachemo-882952272">https://www.linkedin.com/in/haris-tachemo-882952272</a></p>
+            <p><img src="images/facebook.webp" alt=""> Facebook : <a href="https://web.facebook.com/hariskevin.tachemo.1">https://www.facebook.com/haris.tachemo</a></p>
+        </div>
+
+    </footer>
+</div>
+
+<script>
+    const toggleBtn = document.getElementById('toggleBtn');
+    const sidebar = document.getElementById('sidebar');
+
+    toggleBtn.addEventListener('click', () => {
+        sidebar.classList.toggle('active');
+    });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+    emailjs.init("VSmR5D2fguUej1MiO");
+})();
+
+const form = document.getElementById("contact-form");
+const status = document.getElementById("status");
+const startTime = Date.now();
+
+form.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    // 1. Honeypot
+    if (document.getElementById("website").value !== "") return;
+
+    // 2. Délai humain
+    if ((Date.now() - startTime) / 1000 < 3) {
+        status.innerText = "Action suspecte ❌";
+        return;
+    }
+
+    // 3. Anti-flood
+    const lastSent = localStorage.getItem("lastEmailSent");
+    if (lastSent && Date.now() - lastSent < 60000) {
+        status.innerText = "Attendez 1 minute avant de réessayer ⏳";
+        return;
+    }
+
+    emailjs.sendForm("service_7ruqdza", "template_of4pmnj", this)
+        .then(() => {
+            localStorage.setItem("lastEmailSent", Date.now());
+            status.style.color = "lightgreen";
+            status.innerText = "Message envoyé avec succès ✔️";
+            form.reset();
+        })
+        .catch(() => {
+            status.style.color = "red";
+            status.innerText = "Erreur lors de l’envoi ❌";
+        });
+});
+</script>
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
